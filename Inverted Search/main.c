@@ -1,10 +1,3 @@
-/*
-	Name: Adarsh Menon
-	Batch: 26018F
-	Description: Inverted Search
-	
-*/
-
 #include "inverted.h"
 #include<stdlib.h>
 #include<stdio.h>
